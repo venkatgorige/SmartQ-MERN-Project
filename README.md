@@ -1,4 +1,4 @@
-# SmartQ – Digital Queue and Appointment Management System
+# SmartQ â€“ Digital Queue and Appointment Management System
 
 SmartQ is a MERN Stack web application for digital queue management and appointment booking.
 
@@ -28,8 +28,8 @@ SmartQ is a MERN Stack web application for digital queue management and appointm
 - JWT Authentication
 
 ## Project Structure
-- client – React frontend
-- server – Node.js backend
+- client â€“ React frontend
+- server â€“ Node.js backend
 
 ## Setup
 
@@ -46,9 +46,10 @@ SmartQ is a MERN Stack web application for digital queue management and appointm
 4. Run npm run dev.
 
 ## Developer
-Tejeswar Reddy
+gorige venkat
+teja reddy
 
-B.Tech – Computer Science and Engineering (Artificial Intelligence)
+B.Tech â€“ Computer Science and Engineering (Artificial Intelligence)
 
 Annamacharya University
 
