@@ -46,7 +46,7 @@ SmartQ is a MERN Stack web application for digital queue management and appointm
 4. Run npm run dev.
 
 ## Developer
-gorige venkat
+gorige venkat &
 teja reddy
 
 B.Tech – Computer Science and Engineering (Artificial Intelligence)
